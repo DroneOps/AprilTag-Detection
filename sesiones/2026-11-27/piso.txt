@@ -1,0 +1,55 @@
+espejo_20261127_114522.csv  11:45:22  quieto, 93 s en el aire
+  control: pid
+  tags ejecutados (distancia al tag según la cámara): 2 a 10 cm
+  distancia al despegue (medida con el piso): subiendo, hasta 17 cm
+  esperando quieto arriba: media 53, máxima 128, al final 128 cm
+  altura sosteniendo: media 97 cm
+  mandos: cambian 18 rc/s, 0% del tiempo al tope de lado
+  integral del PID al final: +1.3 lado, -4.3 adelante (rc)
+
+espejo_20261127_115056.csv  11:50:56  quieto, 174 s en el aire
+  control: pid
+  tags ejecutados (distancia al tag según la cámara): 2 a 12 cm, 3 a 12 cm, 2 a 10 cm, 10 a 8 cm
+  distancia al despegue (medida con el piso): subiendo, hasta 14 cm
+  esperando quieto arriba: media 43, máxima 100, al final 100 cm
+  altura sosteniendo: media 98 cm
+  mandos: cambian 16 rc/s, 0% del tiempo al tope de lado
+  integral del PID al final: -5.9 lado, -8.0 adelante (rc)
+
+espejo_20261127_115700.csv  11:57:00  no despegó
+
+espejo_20261127_115746.csv  11:57:46  no despegó
+
+espejo_20261127_120246.csv  12:02:46  quieto, 35 s en el aire
+  control: pid
+  distancia al despegue (medida con el piso): subiendo, hasta 19 cm
+  esperando quieto arriba: media 19, máxima 51, al final 51 cm
+  altura sosteniendo: media 94 cm
+  mandos: cambian 20 rc/s, 0% del tiempo al tope de lado
+  integral del PID al final: +3.4 lado, -12.7 adelante (rc)
+
+espejo_20261127_120412.csv  12:04:12  quieto, 62 s en el aire
+  control: pid
+  tags ejecutados (distancia al tag según la cámara): 3 a 13 cm
+  distancia al despegue (medida con el piso): subiendo, hasta 9 cm
+  esperando quieto arriba: media 44, máxima 93, al final 93 cm
+  altura sosteniendo: media 99 cm
+  mandos: cambian 10 rc/s, 0% del tiempo al tope de lado
+  integral del PID al final: -1.7 lado, +1.5 adelante (rc)
+
+espejo_20261127_120541.csv  12:05:41  quieto, 55 s en el aire
+  control: pid
+  tags ejecutados (distancia al tag según la cámara): 3 a 8 cm
+  distancia al despegue (medida con el piso): subiendo, hasta 6 cm
+  esperando quieto arriba: media 38, máxima 84, al final 84 cm
+  altura sosteniendo: media 99 cm
+  mandos: cambian 23 rc/s, 0% del tiempo al tope de lado
+  integral del PID al final: -1.7 lado, +1.3 adelante (rc)
+
+espejo_20261127_120936.csv  12:09:36  avanzando, 115 s en el aire
+  control: pid
+  tags ejecutados (distancia al tag según la cámara): 3 a 15 cm, 4 a 6 cm, 7 a 13 cm
+  de lado al avanzar: hasta 8 cm fuera de la línea del tramo
+  altura al avanzar: mínima 95, media 101 cm
+  mandos: cambian 14 rc/s, 0% del tiempo al tope de lado
+  integral del PID al final: +1.2 lado, -6.1 adelante (rc)

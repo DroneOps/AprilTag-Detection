@@ -1,0 +1,82 @@
+Resumen de sesión — 2026-11-29 00:28 — 8 bitácoras
+
+== espejo_20261127_114522.csv  (espejo)
+   vuelo 62 s | batería 92% -> 49% | temp max 66 C
+   despegue: en el aire a 63 cm (estable, sin ok, despegue 7.0 s)
+   altura en vuelo: min 63 cm, max 101 cm
+   EJECUTÓ tag 2 (Giro izquierda 90) encima: adelante +9, lado -4 cm, giro -27
+   vio tag 2 (Giro izquierda 90) debajo: adelante +8, lado -20 cm
+   final: DONE — aterrizado (sin tags debajo por 18 s: fin)
+   VEREDICTO: REVISAR
+
+== espejo_20261127_115056.csv  (espejo)
+   vuelo 159 s | batería 86% -> 31% | temp max 73 C
+   despegue: en el aire a 78 cm (estable, sin ok, despegue 7.0 s)
+   altura en vuelo: min 72 cm, max 112 cm
+   EJECUTÓ tag 2 (Giro izquierda 90) encima: adelante +10, lado -8 cm, giro -17
+   EJECUTÓ tag 3 (Giro 180) encima: adelante +10, lado -7 cm, giro -9
+   EJECUTÓ tag 2 (Giro izquierda 90) encima: adelante +9, lado -5 cm, giro -22
+   EJECUTÓ tag 10 (Giro 360) encima: adelante +7, lado -3 cm, giro -11
+   vio tag 2 (Giro izquierda 90) debajo: adelante +9, lado -17 cm
+   vio tag 2 (Giro izquierda 90) debajo: adelante +9, lado -16 cm
+   vio tag 3 (Giro 180) debajo: adelante +10, lado -19 cm
+   vio tag 2 (Giro izquierda 90) debajo: adelante +9, lado -26 cm
+   vio tag 2 (Giro izquierda 90) debajo: adelante +6, lado -5 cm
+   vio tag 10 (Giro 360) debajo: adelante +10, lado -19 cm
+   vio tag 7 (Aterrizar) debajo: adelante -25, lado -26 cm
+   vio tag 7 (Aterrizar) debajo: adelante -48, lado -22 cm
+   final: DONE — aterrizado (PARO: q en el aire)
+   problemas: tag perdido
+   detenido a mano: PARO: q en el aire
+   VEREDICTO: REVISAR
+
+== espejo_20261127_115700.csv  (espejo)
+   NO DESPEGÓ: esperando despegue (t)
+   batería 27.0%, temperatura 85.0 C
+   VEREDICTO: sin vuelo
+
+== espejo_20261127_115746.csv  (espejo)
+   NO DESPEGÓ: NO despega: temperatura 82 C < 80 C
+   batería 92.0%, temperatura 81.0 C
+   VEREDICTO: sin vuelo
+
+== espejo_20261127_120246.csv  (espejo)
+   vuelo 27 s | batería 54% -> 36% | temp max 64 C
+   despegue: en el aire a 67 cm (estable, ok del Tello, despegue 5.9 s)
+   altura en vuelo: min 59 cm, max 100 cm
+   final: DONE — aterrizado (el dron no obedece: pide subir y baja (-36 cm en 0.7 s); revisar IMU y helices)
+   VEREDICTO: REVISAR
+
+== espejo_20261127_120412.csv  (espejo)
+   vuelo 56 s | batería 92% -> 61% | temp max 70 C
+   despegue: en el aire a 70 cm (estable, ok del Tello, despegue 5.6 s)
+   altura en vuelo: min 70 cm, max 103 cm
+   EJECUTÓ tag 3 (Giro 180) encima: adelante +10, lado +8 cm, giro +6
+   vio tag 3 (Giro 180) debajo: adelante +9, lado -4 cm
+   final: DONE — aterrizado (sin tags debajo por 18 s: fin)
+   VEREDICTO: REVISAR
+
+== espejo_20261127_120541.csv  (espejo)
+   vuelo 52 s | batería 54% -> 51% | temp max 73 C
+   despegue: en el aire a 67 cm (sin estabilizar, ok del Tello, despegue 5.7 s)
+   altura en vuelo: min 67 cm, max 106 cm
+   EJECUTÓ tag 3 (Giro 180) encima: adelante +3, lado -8 cm, giro -6
+   vio tag 3 (Giro 180) debajo: adelante +9, lado -20 cm
+   final: DONE — aterrizado (sin tags debajo por 18 s: fin)
+   VEREDICTO: REVISAR
+
+== espejo_20261127_120936.csv  (espejo)
+   vuelo 99 s | batería 88% -> 47% | temp max 74 C
+   despegue: en el aire a 72 cm (estable, ok del Tello, despegue 4.9 s)
+   altura en vuelo: min 70 cm, max 145 cm
+   flip a los 76.7 s: antes 125 cm, minimo despues 119.0 cm, a los 5 s 122.0 cm -> OK
+   EJECUTÓ tag 3 (Giro 180) centrado incompleto (adelante +9, lado -12, giro -0)
+   EJECUTÓ tag 4 (Flip 360) encima: adelante +7, lado -5 cm, giro -1
+   vio tag 3 (Giro 180) debajo: adelante +11, lado -13 cm
+   vio tag 3 (Giro 180) debajo: adelante +10, lado -12 cm
+   vio tag 4 (Flip 360) debajo: adelante +10, lado -12 cm
+   vio tag 7 (Aterrizar) debajo: adelante +9, lado -21 cm
+   final: DONE — aterrizado (tag 7: aterrizar)
+   problemas: tag perdido, acercamiento incompleto (por tiempo)
+   VEREDICTO: REVISAR
+
