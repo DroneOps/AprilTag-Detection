@@ -66,7 +66,7 @@ class MissionConfig:
     start_hover_s: float = 2.0
     mission_max_s: float = 240.0
     advance_fb: int = 12
-    advance_timeout_s: float = 10.0
+    advance_timeout_s: float = 25.0
     heading_kp: float = 1.0
     heading_min: int = 20  # con rc 15 el Tello casi no gira: tras un giro seguía rotando 8–11° (real 9-nov)
     heading_max: int = 30
